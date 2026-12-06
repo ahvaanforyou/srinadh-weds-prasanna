@@ -12,10 +12,10 @@
    ========================================================================== */
 const WEDDING_CONFIG = {
   couple: {
-    partner1: 'Srinath Chary',
+    partner1: 'Srinadh Chary',
     partner2: 'Prasanna',
     initials: 'S & P',
-    fullName: 'Srinath Chary & Prasanna'
+    fullName: 'Srinadh Chary & Prasanna'
   },
   // Wedding Date & Time: Sunday, December 13, 2026 at 8:08 AM IST (Sumuhurtham)
   date: '2026-12-13T08:08:00+05:30',
